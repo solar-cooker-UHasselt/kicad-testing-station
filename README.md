@@ -85,3 +85,10 @@ Industries
 The shield follows Arduino's
 [UNO R4 WiFi design files](https://docs.arduino.cc/hardware/uno-r4-wifi/). The board
 is by Lowie Van Vyve for the UHasselt solar cooker project.
+
+## License
+
+[CC BY-SA 4.0](LICENSE). Adafruit's breakout designs are licensed CC BY-SA 3.0, which
+allows adaptations like this board under a later version with the same terms. Arduino's
+UNO R4 WiFi design files, including the 3D model in `external/3dmodels/ABX00087.step`,
+are licensed CC BY-SA 4.0.
