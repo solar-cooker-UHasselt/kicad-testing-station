@@ -16532,7 +16532,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16546,7 +16546,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 430 ohm, ± 1%, 125 mW, 0805 [2012 Metric], Thick Film, General Purpose"
+		(property "Description" "Thin film chip resistor, 430 ohm, ±0.1%, 25 ppm/°C, 125 mW, 0805 [2012 Metric]"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16574,7 +16574,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "/"
+		(property "MPN" "ERA-6AEB431V"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16588,7 +16588,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "/"
+		(property "Manufacturer" "Panasonic Industry"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16602,7 +16602,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "GPR0805430R"
+		(property "SPN" "P430DACT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16616,7 +16616,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "Eurocircuits"
+		(property "Supplier" "DigiKey"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25170,7 +25170,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25184,7 +25184,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 430 ohm, ± 1%, 125 mW, 0805 [2012 Metric], Thick Film, General Purpose"
+		(property "Description" "Thin film chip resistor, 430 ohm, ±0.1%, 25 ppm/°C, 125 mW, 0805 [2012 Metric]"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25212,7 +25212,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "/"
+		(property "MPN" "ERA-6AEB431V"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25226,7 +25226,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "/"
+		(property "Manufacturer" "Panasonic Industry"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25240,7 +25240,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "GPR0805430R"
+		(property "SPN" "P430DACT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25254,7 +25254,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "Eurocircuits"
+		(property "Supplier" "DigiKey"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34175,7 +34175,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34189,7 +34189,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 430 ohm, ± 1%, 125 mW, 0805 [2012 Metric], Thick Film, General Purpose"
+		(property "Description" "Thin film chip resistor, 430 ohm, ±0.1%, 25 ppm/°C, 125 mW, 0805 [2012 Metric]"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34217,7 +34217,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "/"
+		(property "MPN" "ERA-6AEB431V"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34231,7 +34231,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "/"
+		(property "Manufacturer" "Panasonic Industry"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34245,7 +34245,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "GPR0805430R"
+		(property "SPN" "P430DACT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34259,7 +34259,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "Eurocircuits"
+		(property "Supplier" "DigiKey"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")

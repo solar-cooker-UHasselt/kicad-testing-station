@@ -5006,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5017,7 +5017,7 @@
 				)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 430 ohm, ± 1%, 125 mW, 0805 [2012 Metric], Thick Film, General Purpose"
+		(property "Description" "Thin film chip resistor, 430 ohm, ±0.1%, 25 ppm/°C, 125 mW, 0805 [2012 Metric]"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5028,7 +5028,7 @@
 				)
 			)
 		)
-		(property "MPN" "/"
+		(property "MPN" "ERA-6AEB431V"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5039,7 +5039,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "/"
+		(property "Manufacturer" "Panasonic Industry"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5050,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPR0805430R"
+		(property "SPN" "P430DACT-ND"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5061,7 +5061,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Eurocircuits"
+		(property "Supplier" "DigiKey"
 			(at 175.26 71.12 0)
 			(hide yes)
 			(show_name no)
