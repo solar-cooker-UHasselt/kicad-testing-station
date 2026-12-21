@@ -3765,7 +3765,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET 2N-CH 50V 0.2A SOT363"
+		(property "Description" "MOSFET 2N-CH 50V 0.31A SOT363"
 			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3776,7 +3776,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138DWQ-7"
+		(property "MPN" "BSS138DWK-7"
 			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3798,7 +3798,7 @@
 				)
 			)
 		)
-		(property "SPN" "BSS138DWQ-7DITR-ND"
+		(property "SPN" "31-BSS138DWK-7CT-ND"
 			(at 171.45 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4459,7 +4459,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET 2N-CH 50V 0.2A SOT363"
+		(property "Description" "MOSFET 2N-CH 50V 0.31A SOT363"
 			(at 177.8 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4470,7 +4470,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138DWQ-7"
+		(property "MPN" "BSS138DWK-7"
 			(at 177.8 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4492,7 +4492,7 @@
 				)
 			)
 		)
-		(property "SPN" "BSS138DWQ-7DITR-ND"
+		(property "SPN" "31-BSS138DWK-7CT-ND"
 			(at 177.8 74.93 0)
 			(hide yes)
 			(show_name no)

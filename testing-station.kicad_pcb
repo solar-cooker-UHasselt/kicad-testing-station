@@ -22317,7 +22317,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "MOSFET 2N-CH 50V 0.2A SOT363"
+		(property "Description" "MOSFET 2N-CH 50V 0.31A SOT363"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22331,7 +22331,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "BSS138DWQ-7"
+		(property "MPN" "BSS138DWK-7"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22359,7 +22359,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "BSS138DWQ-7DITR-ND"
+		(property "SPN" "31-BSS138DWK-7CT-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
