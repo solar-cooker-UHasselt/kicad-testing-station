@@ -2466,7 +2466,7 @@
 		)
 		(uuid "0c6298ed-3e27-4b9c-9c32-67335632ce63")
 	)
-	(text "JP2 closed on 2/3-wire setups, open for 4-wire"
+	(text "JP3 closed for 2/3-wire, JP2 closed for 2-wire only, both open for 4-wire"
 		(exclude_from_sim no)
 		(at 157.48 125.73 0)
 		(effects
@@ -2477,7 +2477,7 @@
 		)
 		(uuid "4d9067df-6cbd-4392-bf5e-51f3af1c5f96")
 	)
-	(text "R1 = 4x RTD resistance at 0°C (so 400 ohm for a 100 ohm RTD).\nUse high quality 1% or better resistors"
+	(text "R7 = 4x RTD resistance at 0°C (so 400 ohm for a 100 ohm RTD).\nUse high quality 1% or better resistors"
 		(exclude_from_sim no)
 		(at 179.578 71.374 0)
 		(effects
