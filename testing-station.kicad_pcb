@@ -26723,7 +26723,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "DS3231M+TRLTR-ND - Tape & Reel (TR)"
+		(property "SPN" "DS3231M+TRLCT-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
