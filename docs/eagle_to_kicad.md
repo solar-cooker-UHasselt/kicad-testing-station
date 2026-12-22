@@ -33,7 +33,7 @@ Common symbols available in the standard KiCad library:
 - Test points
 
 > [!TIP]
-> ICs are usually not in the standard KiCad library. Use the symbol editor to create them and place new symbols in the [external/symbols/](../external/symbols/) folder.
+> Many ICs are in the standard KiCad library too, so search there first. A symbol it does not have goes into [kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), see [Adding a Part to kicad-common](#adding-a-part-to-kicad-common).
 
 ### Replacing a Symbol
 
@@ -45,14 +45,31 @@ Common symbols available in the standard KiCad library:
 > [!IMPORTANT]
 > Ensure the component is available from [DigiKey](https://www.digikey.com/), [Mouser](https://eu.mouser.com/), or a supplier listed [here](https://www.eurocircuits.com/eurocircuits-preferred-component-suppliers/).
 
-1. Find your component in a [standard package](https://en.wikipedia.org/wiki/List_of_integrated_circuit_packaging_types) within KiCad or online:
+1. Find your component in KiCad's own library, by its part number or its [standard package](https://en.wikipedia.org/wiki/List_of_integrated_circuit_packaging_types). If KiCad does not have it, add it to kicad-common first, see below.
+2. In the schematic, double-click the symbol and link the footprint.
+3. In the PCB layout, select `Tools > Update PCB from Schematic` (shortcut F8). Read the list of changes before you click `Update PCB`: only the footprint you replaced should change.
+4. Check the position and orientation of the new footprint, since its origin can be elsewhere, and that pin 1 is still in the same place.
+5. Run `just check`.
+
+### Adding a Part to kicad-common
+
+Own symbols, footprints and 3D models are shared by all boards in [kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), mounted here as a submodule at `kicad-common/`. Add only what KiCad does not have.
+
+1. Look for the footprint and 3D model online:
    - [Component Search Engine](https://componentsearchengine.com/)
    - [SnapEDA (preferred)](https://www.snapeda.com/)
    - [Ultra Librarian](https://www.ultralibrarian.com/)
    - [Octopart](https://octopart.com/)
-2. Place the footprint in the [external/footprints/](../external/footprints/) folder. Footprints have the `.kicad_mod` extension.
-3. In the schematic, double-click the symbol and link the correct footprint.
-4. In the PCB layout, right-click the footprint, select `Properties` (shortcut E), and change to the new footprint. Ensure the reference value matches the schematic.
+2. Check the pads and pins against the manufacturer's datasheet. Downloaded parts can be wrong.
+3. Add the part to a clone of the `kicad-common` repo, with a row in its register, and run `just klc` there. Its [README](https://github.com/solar-cooker-UHasselt/kicad-common#readme) shows where each file goes.
+4. Once it is on `main` there, update the submodule in this repo and commit the new pointer:
+
+   ```bash
+   git submodule update --remote kicad-common
+   git add kicad-common
+   ```
+
+5. The part is now in the `solar_cooker` library in KiCad.
 
 > [!TIP]
 > Click on a symbol in the schematic to highlight it in the PCB layout.
