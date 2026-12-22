@@ -3985,7 +3985,7 @@
 		(at 176.11 100.09 180)
 		(descr "SOIC, 16 Pin (JEDEC MS-012AC, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOIC SO")
-		(property "Reference" "IC3"
+		(property "Reference" "U7"
 			(at 0 -5.9 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4381,7 +4381,7 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC3-5Y-Pad12)")
+			(net "unconnected-(U7-5Y-Pad12)")
 			(pinfunction "5Y_12")
 			(pintype "output+no_connect")
 			(uuid "e2cfc0d1-6b61-4821-bd7b-025ba2a8814c")
@@ -4391,7 +4391,7 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC3-NC-Pad13)")
+			(net "unconnected-(U7-NC-Pad13)")
 			(pinfunction "NC_13")
 			(pintype "no_connect")
 			(uuid "beb56c1d-bd99-401c-9d96-cbf4d195d155")
@@ -4411,7 +4411,7 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC3-6Y-Pad15)")
+			(net "unconnected-(U7-6Y-Pad15)")
 			(pinfunction "6Y_15")
 			(pintype "output+no_connect")
 			(uuid "a8911ea8-8d00-45b5-9fae-d3f06a187f7f")
@@ -4421,7 +4421,7 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC3-NC-Pad16)")
+			(net "unconnected-(U7-NC-Pad16)")
 			(pinfunction "NC_16")
 			(pintype "no_connect")
 			(uuid "4493ec7d-656c-4547-bacd-e8c9d7441a92")
@@ -19590,7 +19590,7 @@
 		(at 179.4025 110.3125 -90)
 		(descr "Bosch  LGA, 8 Pin (https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME680-DS001-00.pdf#page=44), generated with kicad-footprint-generator ipc_noLead_generator.py")
 		(tags "Bosch LGA NoLead")
-		(property "Reference" "IC1"
+		(property "Reference" "U3"
 			(at -2.9 -2.4 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26575,7 +26575,7 @@
 		(at 142.815 84.26 -90)
 		(descr "SOIC, 16 Pin (JEDEC MS-013AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_wide-rw/rw_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOIC SO")
-		(property "Reference" "IC2"
+		(property "Reference" "U5"
 			(at 0 6.1 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26911,7 +26911,7 @@
 			(size 2.05 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC2-32KHZ-Pad1)")
+			(net "unconnected-(U5-32KHZ-Pad1)")
 			(pinfunction "32KHZ_1")
 			(pintype "open_collector+no_connect")
 			(uuid "64e6111b-8672-46ad-8e60-e224269df88b")
@@ -26931,7 +26931,7 @@
 			(size 2.05 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC2-~{INT}{slash}SQW-Pad3)")
+			(net "unconnected-(U5-~{INT}{slash}SQW-Pad3)")
 			(pinfunction "~{INT}/SQW_3")
 			(pintype "open_collector+no_connect")
 			(uuid "3800246f-1d18-4b71-9b5b-179a9467da27")
@@ -26941,7 +26941,7 @@
 			(size 2.05 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(IC2-~{RST}-Pad4)")
+			(net "unconnected-(U5-~{RST}-Pad4)")
 			(pinfunction "~{RST}_4")
 			(pintype "bidirectional+no_connect")
 			(uuid "81b9b92c-676f-4c79-bcf8-8db2a54d8512")
@@ -32418,7 +32418,7 @@
 		(at 139.54 109.93 90)
 		(descr "Keystone 3000 coin cell retainer for 12 mm cells, SMD, with the square negative contact pad of Keystone drawing 3000 rev M, http://www.keyelco.com/product-pdf.cfm?p=777")
 		(tags "Keystone type 3000 coin cell retainer")
-		(property "Reference" "B1"
+		(property "Reference" "BT1"
 			(at 0 8 90)
 			(layer "B.SilkS")
 			(uuid "4f90e303-f4af-4540-8979-747390b3bfa3")

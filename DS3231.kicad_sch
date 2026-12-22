@@ -2222,7 +2222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c04df5b-86a5-4f8c-a757-4dd6327405e6")
-		(property "Reference" "IC2"
+		(property "Reference" "U5"
 			(at 156.21 94.615 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2372,7 +2372,7 @@
 		(instances
 			(project "testing-station"
 				(path "/ed3950ec-e24f-4dd6-b9cc-eca012f1333b/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26"
-					(reference "IC2")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -2466,7 +2466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ac48905-b325-4323-9476-7f18fe0f217e")
-		(property "Reference" "B1"
+		(property "Reference" "BT1"
 			(at 170.18 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +2574,7 @@
 		(instances
 			(project "testing-station"
 				(path "/ed3950ec-e24f-4dd6-b9cc-eca012f1333b/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26"
-					(reference "B1")
+					(reference "BT1")
 					(unit 1)
 				)
 			)

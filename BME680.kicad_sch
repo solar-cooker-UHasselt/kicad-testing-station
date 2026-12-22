@@ -5611,7 +5611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7454a15-ecae-4c7c-96f0-e487d11b97dd")
-		(property "Reference" "IC1"
+		(property "Reference" "U3"
 			(at 123.19 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5738,7 +5738,7 @@
 		(instances
 			(project "testing-station"
 				(path "/ed3950ec-e24f-4dd6-b9cc-eca012f1333b/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d"
-					(reference "IC1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
