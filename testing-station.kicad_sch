@@ -6697,7 +6697,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1ca88499-d748-4b90-aab3-29c15d56b5e6")
 		(property "Reference" "TP1"
@@ -9078,7 +9078,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "84f8fc51-b247-4507-8a3d-34896af82182")
 		(property "Reference" "TP5"
@@ -9281,7 +9281,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9d867d41-e957-4622-9038-6849dc67d560")
 		(property "Reference" "TP3"
@@ -9503,7 +9503,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a6ba97c3-44cb-4e0c-beaf-bf3597a245d2")
 		(property "Reference" "TP2"
@@ -10092,7 +10092,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "de701d66-0a47-4b3b-a735-0d0e34d91ee8")
 		(property "Reference" "TP6"
@@ -10544,7 +10544,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f1f0cfbd-883c-40ed-8082-7814c838ba7b")
 		(property "Reference" "TP4"
