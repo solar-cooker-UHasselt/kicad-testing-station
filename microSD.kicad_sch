@@ -402,7 +402,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2654,7 +2654,7 @@
 				)
 			)
 		)
-		(property "Footprint" "external_footprints:MEM2061-01-188-00-A"
+		(property "Footprint" "solar_cooker:MEM2061-01-188-00-A"
 			(at 233.68 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2740,7 +2740,7 @@
 		(pin "3"
 			(uuid "700906d2-ed0f-4292-ad6a-6eb60d1edab3")
 		)
-		(pin "11"
+		(pin "SH"
 			(uuid "b0559e25-fcb4-43af-9c42-24403acd39a3")
 		)
 		(pin "1"
