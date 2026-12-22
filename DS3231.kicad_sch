@@ -2488,7 +2488,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "external_footprints:CR1220"
+		(property "Footprint" "solar_cooker:BatteryHolder_Keystone_3000_1x12mm_SquarePad"
 			(at 172.72 100.076 90)
 			(hide yes)
 			(show_name no)
