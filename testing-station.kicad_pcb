@@ -4005,7 +4005,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC4050D"
+		(property "Value" "CD74HC4050M96"
 			(at 0 5.9 0)
 			(layer "F.Fab")
 			(uuid "f62751b0-f36f-4455-832e-a7571ca33800")
@@ -4107,6 +4107,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOIC*3.9x9.9mm*P1.27mm*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/47b2b65e-1386-41b0-906e-47ff49143acd")
 		(sheetname "/microSD/")
 		(sheetfile "microSD.kicad_sch")
@@ -4350,7 +4351,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "GND_8")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "14159c7f-04de-4297-8ba1-5118774f8e00")
 		)
 		(pad "9" smd roundrect
@@ -4400,7 +4401,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(IC3-NC-Pad13)")
 			(pinfunction "NC_13")
-			(pintype "passive+no_connect")
+			(pintype "no_connect")
 			(uuid "beb56c1d-bd99-401c-9d96-cbf4d195d155")
 		)
 		(pad "14" smd roundrect
@@ -4430,7 +4431,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(IC3-NC-Pad16)")
 			(pinfunction "NC_16")
-			(pintype "passive+no_connect")
+			(pintype "no_connect")
 			(uuid "4493ec7d-656c-4547-bacd-e8c9d7441a92")
 		)
 		(embedded_fonts no)
