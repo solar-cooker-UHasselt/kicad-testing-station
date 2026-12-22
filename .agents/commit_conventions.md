@@ -36,9 +36,9 @@ Choose by the change's *nature*, not by copying past messages.
 ## Scope
 
 Optional. In use: `sch` (schematic), `pcb` (board), `bom` (BOM fields), `lib`
-(`external/`: symbols, footprints, 3D models). For a change inside one sub-sheet, the
-sheet name works as scope: `bme680`, `ds3231`, `max31865`, `microsd`. Leave the scope
-out when a commit spans several.
+(library tables and the `kicad-common/` submodule). For a change inside one sub-sheet,
+the sheet name works as scope: `bme680`, `ds3231`, `max31865`, `microsd`. Leave the
+scope out when a commit spans several.
 
 ## Rules
 

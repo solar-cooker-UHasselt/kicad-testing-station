@@ -32,9 +32,6 @@ Each document and the one type it is:
 - **Sub-sheets.** Each is named after its breakout's main part, written as the part is
   printed: `BME680.kicad_sch`, `DS3231.kicad_sch`, `MAX31865.kicad_sch`,
   `microSD.kicad_sch`, as in the breakout repos.
-- **Parts in `external/`.** Symbols, footprints and 3D models of one part are named
-  after it or its manufacturer part number, as printed: e.g. `MAX31865.kicad_sym`,
-  `MAX31865ATP+.kicad_mod`, `ABX00087.step`.
 - **KiCad's own names.** `sym-lib-table` and `fp-lib-table` are the names KiCad looks
   for.
 
