@@ -19,7 +19,7 @@ Every measurement goes to a CSV file on a microSD card, stamped by a DS3231 real
 clock, and shows on an LCD. The MAX31865, BME680, DS3231 and microSD circuits are
 Adafruit's breakouts, drawn onto the shield as schematic sheets. Each also has its own
 repo, see the [board overview](https://solar-cooker-uhasselt.github.io/). The sensors outside the box
-connect to screw terminals, the LCD to a 20-pin FPC connector.
+connect to screw terminals, the LCD to an 18-pin FPC connector.
 
 [![3D render of the board, top side](https://solar-cooker-uhasselt.github.io/kicad-testing-station/testing-station-render-top.png)](https://solar-cooker-uhasselt.github.io/kicad-testing-station/)
 
@@ -37,16 +37,24 @@ connect to screw terminals, the LCD to a 20-pin FPC connector.
 ### Requirements
 
 - [KiCad 10](https://www.kicad.org/download/), to open and edit the board
-- [git](https://git-scm.com), to clone the repo
+- [git](https://git-scm.com), to clone the repo with its library
 - Optional, for the checks: [just](https://just.systems)
 
 ### Clone
 
+Own symbols, footprints and 3D models come from
+[kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), a git submodule
+at `kicad-common/`. Clone with it:
+
 ```bash
-git clone https://github.com/solar-cooker-UHasselt/kicad-testing-station.git
+git clone --recurse-submodules https://github.com/solar-cooker-UHasselt/kicad-testing-station.git
 ```
 
-Own symbols, footprints and 3D models are in `external/`, in the repo itself.
+Or, in a clone made without it:
+
+```bash
+git submodule update --init
+```
 
 ## Usage
 
@@ -89,5 +97,6 @@ is by Lowie Van Vyve for the UHasselt solar cooker project.
 
 [CC BY-SA 4.0](LICENSE). Adafruit's breakout designs are licensed CC BY-SA 3.0, which
 allows adaptations like this board under a later version with the same terms. Arduino's
-UNO R4 WiFi design files, including the 3D model in `external/3dmodels/ABX00087.step`,
-are licensed CC BY-SA 4.0.
+UNO R4 WiFi design files, including the 3D model `ABX00087.step` in
+[kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), are licensed
+CC BY-SA 4.0.

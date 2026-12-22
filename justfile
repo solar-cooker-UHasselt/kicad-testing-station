@@ -8,6 +8,10 @@ opener := if os() == "macos" { "open" } else { "xdg-open" }
 default:
     @just --list
 
+# Fetch the kicad-common library submodule
+setup:
+    git submodule update --init
+
 # Run ERC on the schematic, fail on errors, full report in tmp/erc.rpt
 [private]
 erc:
