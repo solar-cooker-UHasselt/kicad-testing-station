@@ -35217,7 +35217,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "BATT RETAIN COIN 1 CELL PC PIN"
+		(property "Description" "BATTERY RETAINER COIN 12MM SMD"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35245,7 +35245,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "3001"
+		(property "MPN" "3000"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35273,7 +35273,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "36-3001-ND"
+		(property "SPN" "36-3000-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
