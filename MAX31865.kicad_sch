@@ -5855,7 +5855,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "external_footprints:LI0805G201R-10"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 141.478 41.91 90)
 			(hide yes)
 			(show_name no)
