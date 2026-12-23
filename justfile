@@ -4,7 +4,6 @@ board := "testing-station"
 rules := "eurocircuits-proto-6c"
 rules_src := "kicad-common/design-rules/" + rules + ".kicad_dru"
 opener := if os() == "macos" { "open" } else { "xdg-open" }
-kiri_home := env("KIRI_HOME", home_directory() / ".local/share/kiri")
 
 # List the recipes
 [private]
@@ -62,7 +61,6 @@ open: pdf
     {{ opener }} outputs/{{ board }}-schematic.pdf
     {{ opener }} outputs/{{ board }}-board.pdf
 
-# Show the uncommitted changes in the browser with kiri, or the last commits: just kiri 5
+# Show the unstaged changes and the last commit with kiri, or more versions: just kiri 5
 kiri versions="2":
-    @test -x "{{ kiri_home }}/bin/kiri" || { echo "kiri not found, run: git clone --recurse-submodules https://github.com/leoheck/kiri.git {{ kiri_home }}" >&2; exit 1; }
-    KIRI_HOME="{{ kiri_home }}" PATH="{{ kiri_home }}/submodules/KiCad-Diff/bin:{{ kiri_home }}/bin:$PATH" kiri --remove --last {{ versions }} {{ board }}.kicad_pro
+    kiri --remove --last {{ versions }} {{ board }}.kicad_pro
