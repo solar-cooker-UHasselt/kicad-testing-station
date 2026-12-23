@@ -30,11 +30,11 @@
 	(constraint hole_clearance (min 0.25mm)))
 
 (rule "EC copper to edge, outer layers"
-	(layer outer)
 	(constraint edge_clearance (min 0.25mm)))
 
+# DRC ignores (layer inner) for the board edge, so a condition names the layers.
 (rule "EC copper to edge, inner layers"
-	(layer inner)
+	(condition "A.Layer == 'In*.Cu'")
 	(constraint edge_clearance (min 0.4mm)))
 
 (rule "EC 6C via diameter"
