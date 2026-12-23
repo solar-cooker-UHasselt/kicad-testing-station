@@ -2463,7 +2463,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9ac48905-b325-4323-9476-7f18fe0f217e")
 		(property "Reference" "BT1"
