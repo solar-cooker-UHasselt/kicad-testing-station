@@ -9,7 +9,7 @@
 		(date "2026-10-18")
 		(rev "3.2-dev")
 		(company "UHasselt, Solar Cooker")
-		(comment 1 "Testing station for the solar cooker breakouts")
+		(comment 1 "Based on the Adafruit MicroSD breakout, CC BY-SA 3.0")
 		(comment 2 "Design: Lowie Van Vyve")
 		(comment 3 "github.com/solar-cooker-UHasselt/kicad-testing-station")
 	)

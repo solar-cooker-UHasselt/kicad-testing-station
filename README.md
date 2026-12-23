@@ -89,8 +89,15 @@ Specific to this repo:
 ## Authors and acknowledgment
 
 The breakout circuits are Adafruit's designs, by Limor Fried/Ladyada for Adafruit
-Industries
-([source files](https://learn.adafruit.com/accessing-and-using-adafruit-pcb-design-files/finding-and-downloading)).
+Industries, changed as listed in our repo of each breakout:
+
+| Circuit  | Adafruit's source                                                                                                    | Changes                                                                                                                |
+| -------- | -------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| BME680   | [Adafruit-BME680-PCB](https://github.com/adafruit/Adafruit-BME680-PCB)                                               | [kicad-adafruit-bme680](https://github.com/solar-cooker-UHasselt/kicad-adafruit-bme680#authors-and-acknowledgment)     |
+| DS3231   | [Adafruit-DS3231-Precision-RTC-Breakout-PCB](https://github.com/adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB) | [kicad-adafruit-ds3231](https://github.com/solar-cooker-UHasselt/kicad-adafruit-ds3231#authors-and-acknowledgment)     |
+| MAX31865 | [Adafruit-MAX31865-PCB](https://github.com/adafruit/Adafruit-MAX31865-PCB)                                           | [kicad-adafruit-max31865](https://github.com/solar-cooker-UHasselt/kicad-adafruit-max31865#authors-and-acknowledgment) |
+| microSD  | [MicroSD-breakout-board](https://github.com/adafruit/MicroSD-breakout-board)                                         | [kicad-adafruit-microsd](https://github.com/solar-cooker-UHasselt/kicad-adafruit-microsd#authors-and-acknowledgment)   |
+
 The shield follows Arduino's
 [UNO R4 WiFi design files](https://docs.arduino.cc/hardware/uno-r4-wifi/). The board
 is by Lowie Van Vyve for the UHasselt solar cooker project.
