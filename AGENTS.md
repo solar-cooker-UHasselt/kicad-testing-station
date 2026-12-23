@@ -22,11 +22,9 @@ first, then copied here.
 ```
 testing-station.kicad_pro # project: board setup, pinned libraries, revision
 testing-station.kicad_sch # schematic, top-level sheet
-BME680.kicad_sch          # sub-sheets, one per breakout circuit (MAX31865 used three
-DS3231.kicad_sch          #   times), named after the breakouts
-MAX31865.kicad_sch
-microSD.kicad_sch
 testing-station.kicad_pcb # board layout
+sheets/                   # sub-sheets, one per breakout circuit: BME680, DS3231,
+                          #   MAX31865 (used three times), microSD
 testing-station.kicad_dru # custom DRC rules, a copy from kicad-common (just rules)
 drawing_sheet.kicad_wks   # title block and logos, this repo's own copy
 sym-lib-table             # symbol library: solar_cooker from kicad-common
@@ -45,7 +43,7 @@ docs/                     # guides: Eagle to KiCad, PCB manufacturing, KiCad too
 | To change…                                   | Edit                                                                     |
 | -------------------------------------------- | ------------------------------------------------------------------------ |
 | The circuit around the breakouts             | `testing-station.kicad_sch` in KiCad, then F8 to the board               |
-| A breakout circuit                           | its sub-sheet, e.g. `DS3231.kicad_sch`, then F8                          |
+| A breakout circuit                           | its sub-sheet, e.g. `sheets/DS3231.kicad_sch`, then F8                   |
 | Placement, routing, zones                    | `testing-station.kicad_pcb` in KiCad                                     |
 | An own symbol, footprint or 3D model         | the `kicad-common` repo, then update the submodule here                  |
 | The DRC rules (board maker limits)           | `kicad-common/design-rules/`, then update the submodule and `just rules` |

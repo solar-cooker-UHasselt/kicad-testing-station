@@ -10346,7 +10346,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "microSD.kicad_sch"
+		(property "Sheetfile" "sheets/microSD.kicad_sch"
 			(at 147.32 69.1646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10431,7 +10431,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MAX31865.kicad_sch"
+		(property "Sheetfile" "sheets/MAX31865.kicad_sch"
 			(at 147.066 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10517,7 +10517,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "DS3231.kicad_sch"
+		(property "Sheetfile" "sheets/DS3231.kicad_sch"
 			(at 120.65 64.0846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10582,7 +10582,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "BME680.kicad_sch"
+		(property "Sheetfile" "sheets/BME680.kicad_sch"
 			(at 94.996 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10667,7 +10667,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MAX31865.kicad_sch"
+		(property "Sheetfile" "sheets/MAX31865.kicad_sch"
 			(at 94.996 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10752,7 +10752,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MAX31865.kicad_sch"
+		(property "Sheetfile" "sheets/MAX31865.kicad_sch"
 			(at 120.396 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)

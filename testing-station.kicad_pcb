@@ -2649,7 +2649,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/a564d6c0-b89c-4d53-9ba2-559859bfd723")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3615,7 +3615,7 @@
 		(property ki_fp_filters "microSD*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/88cf8962-30e5-4aee-84bb-ba26492a01ad")
 		(sheetname "/microSD/")
-		(sheetfile "microSD.kicad_sch")
+		(sheetfile "sheets/microSD.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4102,7 +4102,7 @@
 		(property ki_fp_filters "SOIC*3.9x9.9mm*P1.27mm*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/47b2b65e-1386-41b0-906e-47ff49143acd")
 		(sheetname "/microSD/")
-		(sheetfile "microSD.kicad_sch")
+		(sheetfile "sheets/microSD.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5353,7 +5353,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26/46683074-3936-4789-afe7-702380814192")
 		(sheetname "/DS3231/")
-		(sheetfile "DS3231.kicad_sch")
+		(sheetfile "sheets/DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5544,7 +5544,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/5e3853ea-e5c7-4115-a8b9-a9b3dbf5f9ff")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5747,7 +5747,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/a564d6c0-b89c-4d53-9ba2-559859bfd723")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6724,7 +6724,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/f1243410-0264-4c10-ad02-e37b7c50ea3b")
 		(sheetname "/microSD/")
-		(sheetfile "microSD.kicad_sch")
+		(sheetfile "sheets/microSD.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6927,7 +6927,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/a564d6c0-b89c-4d53-9ba2-559859bfd723")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10649,7 +10649,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/58cff266-5bae-43ab-a5fd-15ac6fe4d82a")
 		(sheetname "/microSD/")
-		(sheetfile "microSD.kicad_sch")
+		(sheetfile "sheets/microSD.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10945,7 +10945,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/535b300a-c6bc-4326-93aa-a53347054cf5/5988cc28-ca88-4037-9e47-7089cc5a1bf2")
 		(sheetname "/microSD/")
-		(sheetfile "microSD.kicad_sch")
+		(sheetfile "sheets/microSD.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11339,7 +11339,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/c8228669-0532-48b4-a1ff-49fb48e124e7")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11623,7 +11623,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/6b0d884f-0123-4b4a-a0cf-baa5ca05a4da")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11907,7 +11907,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26/081ce01e-cb28-4d34-a24c-77c51e902bba")
 		(sheetname "/DS3231/")
-		(sheetfile "DS3231.kicad_sch")
+		(sheetfile "sheets/DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12581,7 +12581,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/a0b0174d-4ab9-465b-b8b4-d11984cee639")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12893,7 +12893,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/d58db758-3d18-4d5d-acaf-3863490307ce")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13249,7 +13249,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/26cbf0b2-12c3-432c-94c2-4f755995f99a")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13533,7 +13533,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/4a02cc2e-5b08-4bc9-8f55-d4bbb55d04bd")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13812,7 +13812,7 @@
 		(property ki_fp_filters "TQFN*1EP*5x5mm*P0.65mm*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/f502fc77-cf5e-4b68-95ea-06ead7030f58")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14453,7 +14453,7 @@
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/5b139006-23e4-4eff-9d27-a2b207aae39b")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14747,7 +14747,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/f8d7463e-25f8-4cff-80f5-41e7b07760a7")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15103,7 +15103,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/45d1ac9d-0aa8-4fee-9ede-8938007e2095")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15471,7 +15471,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/2ff30d16-daf9-4a4a-a2ed-c11222dfea58")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16183,7 +16183,7 @@
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/5b139006-23e4-4eff-9d27-a2b207aae39b")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16477,7 +16477,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/759779d7-d11b-4ded-8b6e-df98ad51f768")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16691,7 +16691,7 @@
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/5b139006-23e4-4eff-9d27-a2b207aae39b")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16985,7 +16985,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/9d003f90-dc7e-4bc6-a1dc-307fc2185330")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17264,7 +17264,7 @@
 		(property ki_fp_filters "TQFN*1EP*5x5mm*P0.65mm*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/f502fc77-cf5e-4b68-95ea-06ead7030f58")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17975,7 +17975,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/89e84ffa-fb9e-4b6c-8d74-dc271241f126")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18259,7 +18259,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/6130a89c-9b47-48c2-bc30-f49c5636ee44")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18543,7 +18543,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/26cbf0b2-12c3-432c-94c2-4f755995f99a")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18855,7 +18855,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/88df3fe5-2151-486b-9238-ceac7cbe8ff8")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19206,7 +19206,7 @@
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/b7a86198-8dcd-4935-8cec-7db766d00088")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19432,7 +19432,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/a0b0174d-4ab9-465b-b8b4-d11984cee639")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19702,7 +19702,7 @@
 		(property ki_fp_filters "*LGA*3x3mm*P0.8mm*Clockwise*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/a7454a15-ecae-4c7c-96f0-e487d11b97dd")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20514,7 +20514,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/d58db758-3d18-4d5d-acaf-3863490307ce")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20870,7 +20870,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/899a10c9-7403-4e11-8e90-973252d3d159")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21176,7 +21176,7 @@
 		(property ki_fp_filters "TSOP* SC?70* SC?88* SOT?363*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/71779bac-3522-4815-b26e-4c29bbd27789")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21528,7 +21528,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/9a0281db-66da-4b0e-b71c-ba8d4de69ccb")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21807,7 +21807,7 @@
 		(property ki_fp_filters "TQFN*1EP*5x5mm*P0.65mm*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/f502fc77-cf5e-4b68-95ea-06ead7030f58")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22518,7 +22518,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/660dedc3-8bf2-45cc-b546-160d9164ac27")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22858,7 +22858,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/41e150e6-9a5d-469e-abb7-13bf6fc7f522")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23142,7 +23142,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/759779d7-d11b-4ded-8b6e-df98ad51f768")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23426,7 +23426,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/89e84ffa-fb9e-4b6c-8d74-dc271241f126")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23710,7 +23710,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/bc2ffce6-31f0-43ea-a16e-aa48e3d477a5")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23994,7 +23994,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/08727c9c-3fc5-42ee-bceb-20d1d0978570")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24646,7 +24646,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/129e5c40-edf2-47f5-a789-9d31a57d273f")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24930,7 +24930,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/41e150e6-9a5d-469e-abb7-13bf6fc7f522")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25214,7 +25214,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/660dedc3-8bf2-45cc-b546-160d9164ac27")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25582,7 +25582,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/d58db758-3d18-4d5d-acaf-3863490307ce")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25933,7 +25933,7 @@
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/b7a86198-8dcd-4935-8cec-7db766d00088")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26159,7 +26159,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/6b0d884f-0123-4b4a-a0cf-baa5ca05a4da")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26429,7 +26429,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/7e22e2c2-9f9e-4784-92a8-ea554e7deb4d/409ebe11-0e87-4761-a563-5e6b3d643b17")
 		(sheetname "/BME680/")
-		(sheetfile "BME680.kicad_sch")
+		(sheetfile "sheets/BME680.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26701,7 +26701,7 @@
 		(property ki_fp_filters "SOIC*7.5x10.3mm*P1.27mm*")
 		(path "/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26/4c04df5b-86a5-4f8c-a757-4dd6327405e6")
 		(sheetname "/DS3231/")
-		(sheetfile "DS3231.kicad_sch")
+		(sheetfile "sheets/DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27239,7 +27239,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/88df3fe5-2151-486b-9238-ceac7cbe8ff8")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27595,7 +27595,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/45d1ac9d-0aa8-4fee-9ede-8938007e2095")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27935,7 +27935,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/a0b0174d-4ab9-465b-b8b4-d11984cee639")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28247,7 +28247,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/2ff30d16-daf9-4a4a-a2ed-c11222dfea58")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28603,7 +28603,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26/2f8f3d7e-af85-4c47-8991-645df15fdd3f")
 		(sheetname "/DS3231/")
-		(sheetfile "DS3231.kicad_sch")
+		(sheetfile "sheets/DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28887,7 +28887,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/bc2ffce6-31f0-43ea-a16e-aa48e3d477a5")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29171,7 +29171,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/6b0d884f-0123-4b4a-a0cf-baa5ca05a4da")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29455,7 +29455,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/45d1ac9d-0aa8-4fee-9ede-8938007e2095")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29823,7 +29823,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/2ff30d16-daf9-4a4a-a2ed-c11222dfea58")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30179,7 +30179,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/41e150e6-9a5d-469e-abb7-13bf6fc7f522")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30463,7 +30463,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/bc2ffce6-31f0-43ea-a16e-aa48e3d477a5")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30742,7 +30742,7 @@
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/b7a86198-8dcd-4935-8cec-7db766d00088")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30968,7 +30968,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/555649cf-4903-46cd-aa63-9d48293bec40/89e84ffa-fb9e-4b6c-8d74-dc271241f126")
 		(sheetname "/MAX31865_3/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31252,7 +31252,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/26cbf0b2-12c3-432c-94c2-4f755995f99a")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31536,7 +31536,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/660dedc3-8bf2-45cc-b546-160d9164ac27")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31876,7 +31876,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3c2899f-e06d-436a-b13e-f951511bf9c5/759779d7-d11b-4ded-8b6e-df98ad51f768")
 		(sheetname "/MAX31865_1/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32188,7 +32188,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e646e214-cec3-4f14-b9f0-d7bac185d28f/88df3fe5-2151-486b-9238-ceac7cbe8ff8")
 		(sheetname "/MAX31865_2/")
-		(sheetfile "MAX31865.kicad_sch")
+		(sheetfile "sheets/MAX31865.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32528,7 +32528,7 @@
 		)
 		(path "/7b5dd94c-543e-4c31-b2c6-5bdcb1b32a26/9ac48905-b325-4323-9476-7f18fe0f217e")
 		(sheetname "/DS3231/")
-		(sheetfile "DS3231.kicad_sch")
+		(sheetfile "sheets/DS3231.kicad_sch")
 		(units
 			(unit
 				(name "A")
