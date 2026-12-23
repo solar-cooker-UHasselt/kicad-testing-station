@@ -1203,7 +1203,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "470"
 			(at 0 1.82 90)
 			(layer "F.Fab")
 			(uuid "9329cf33-ac30-473b-b112-95baecbd81c2")
@@ -1227,7 +1227,7 @@
 				)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 150 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
+		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1279,7 +1279,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPR1206150R"
+		(property "SPN" "GPR1206470R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9343,7 +9343,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "470"
 			(at 0 1.82 90)
 			(layer "F.Fab")
 			(uuid "6f203f8e-185c-4b22-bb97-4509b15db67d")
@@ -9367,7 +9367,7 @@
 				)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 150 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
+		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9419,7 +9419,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPR1206150R"
+		(property "SPN" "GPR1206470R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

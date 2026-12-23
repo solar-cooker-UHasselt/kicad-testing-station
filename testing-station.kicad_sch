@@ -6573,7 +6573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "470"
 			(at 100.33 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +6606,7 @@
 				)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 150 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
+		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
 			(at 99.06 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -6650,7 +6650,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPR1206150R"
+		(property "SPN" "GPR1206470R"
 			(at 99.06 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -7629,7 +7629,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "470"
 			(at 116.205 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,7 +7662,7 @@
 				)
 			)
 		)
-		(property "Description" "SMD Chip Resistor, 150 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
+		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 250 mW, 1206 [3216 Metric], Thick Film, General Purpose"
 			(at 114.935 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -7706,7 +7706,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPR1206150R"
+		(property "SPN" "GPR1206470R"
 			(at 114.935 130.81 0)
 			(hide yes)
 			(show_name no)
