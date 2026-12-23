@@ -6646,7 +6646,7 @@
 				)
 			)
 		)
-		(property "Description" "10 µF ±10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Description" "10 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6695,7 +6695,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0805106"
+		(property "SPN" "GPC0805106-16-X7R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
