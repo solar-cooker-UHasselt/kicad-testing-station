@@ -1,0 +1,45 @@
+(version 1)
+
+# Eurocircuits PCB proto, class 6C. Sizes and reasons: docs/eurocircuits.md
+# in kicad-common. Copied to each board by `just rules`, change it only there.
+# Pad rings and holes include the drill, 0.10 mm larger than the finished hole.
+
+(rule "EC 6C track width"
+	(constraint track_width (min 0.15mm)))
+
+(rule "EC 6C copper clearance"
+	(constraint clearance (min 0.2mm)))
+
+(rule "EC 6C via ring"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.125mm)))
+
+(rule "EC 6C pad ring"
+	(condition "A.Type == 'Pad'")
+	(constraint annular_width (min 0.175mm)))
+
+(rule "EC C plated hole"
+	(condition "A.isPlated()")
+	(constraint hole_size (min 0.25mm)))
+
+(rule "EC C non-plated hole"
+	(condition "!A.isPlated()")
+	(constraint hole_size (min 0.35mm)))
+
+(rule "EC 6C hole to copper"
+	(constraint hole_clearance (min 0.25mm)))
+
+(rule "EC copper to edge, outer layers"
+	(layer outer)
+	(constraint edge_clearance (min 0.25mm)))
+
+(rule "EC copper to edge, inner layers"
+	(layer inner)
+	(constraint edge_clearance (min 0.4mm)))
+
+(rule "EC 6C via diameter"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.6mm)))
+
+(rule "EC hole to hole"
+	(constraint hole_to_hole (min 0.35mm)))

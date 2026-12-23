@@ -11,9 +11,10 @@ Every commit leaves ERC and DRC no worse than the commit before it:
 just check
 ```
 
-It runs ERC and DRC with `kicad-cli` and writes the reports to `tmp/`. ERC runs on the
-top-level sheet only, which includes the sub-sheets (`BME680`, `DS3231`, `MAX31865`,
-`microSD`). For a change to the CI workflow, also run `just ci`.
+It checks that `testing-station.kicad_dru` matches its source in kicad-common, then runs
+ERC and DRC with `kicad-cli` and writes the reports to `tmp/`. ERC runs on the top-level
+sheet only, which includes the sub-sheets (`BME680`, `DS3231`, `MAX31865`, `microSD`).
+For a change to the CI workflow, also run `just ci`.
 
 Compare the violation counts with the previous commit. A commit that fixes violations
 says which ones in its body.

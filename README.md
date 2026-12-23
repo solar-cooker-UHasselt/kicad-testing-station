@@ -61,7 +61,8 @@ git submodule update --init
 Open `testing-station.kicad_pro` in KiCad 10. The schematic, with a sheet per breakout
 circuit, and the board open from there.
 
-Before committing, run ERC and DRC, reports in `tmp/`:
+Before committing, run ERC and DRC (DRC includes the Eurocircuits PCB proto limits),
+reports in `tmp/`:
 
 ```bash
 just check
