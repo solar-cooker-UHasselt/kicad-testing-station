@@ -7333,7 +7333,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Everlight Electronics Co Ltd"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 114.935 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7344,7 +7344,7 @@
 				)
 			)
 		)
-		(property "MPN" "QTLP650D2TR"
+		(property "MPN" "150120SS75000"
 			(at 114.935 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7366,7 +7366,7 @@
 				)
 			)
 		)
-		(property "SPN" "1080-1417-2-ND"
+		(property "SPN" "732-4992-1-ND"
 			(at 114.935 121.92 0)
 			(hide yes)
 			(show_name no)

@@ -944,7 +944,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Everlight Electronics Co Ltd"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -957,7 +957,7 @@
 				)
 			)
 		)
-		(property "MPN" "QTLP650D2TR"
+		(property "MPN" "150120SS75000"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -983,7 +983,7 @@
 				)
 			)
 		)
-		(property "SPN" "1080-1417-2-ND"
+		(property "SPN" "732-4992-1-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
