@@ -69,7 +69,11 @@ Needs KiCad 10 (`kicad-cli`) and just. `just ci` also needs act and Docker.
 ```bash
 just check   # rules copy current, ERC (top-level sheet), DRC with schematic parity
 just ci      # the KiBot workflow locally with act, for workflow changes
+just kiri    # the uncommitted changes next to the last commit, in the browser
 ```
+
+After a change to the schematic or the board, run `just kiri` in the background to show
+it to the maintainer. It keeps running until it is stopped.
 
 Done when: ERC 0 errors, DRC 0 errors, 0 parity issues. Compare the counts with the
 previous commit. `just ci` caches kicad-ci's `v1`: after the tag moves, clear it with
