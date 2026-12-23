@@ -27,6 +27,8 @@ connect to screw terminals, the LCD to an 18-pin FPC connector.
 - [Board page](https://solar-cooker-uhasselt.github.io/kicad-testing-station/): 3D
   renders, drawings, schematic and board PDF, interactive BOM and the BOM CSV for
   Eurocircuits, rebuilt by CI on every push to `main`
+- [Past orders](https://github.com/solar-cooker-UHasselt/kicad-testing-station/releases): the files of
+  each version we ordered
 - [Port an Eagle design to KiCad](docs/eagle_to_kicad.md): how the Adafruit and
   Arduino parts were brought into KiCad, and replacing symbols and footprints
 - [PCB manufacturing](docs/pcb_manufacturing.md): the Eurocircuits BOM and checking
